@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="movil.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css">
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+  <link rel="stylesheet" href="animate.css/animate.css">
+  <script src="wow.min.js/wow.min.js"></script>
+  <script src="responsiveslide.js"></script>
+  <title>ProyectoFinal</title>
+</head>
+  <body>
+      <a href="#inicio" class="btn-arriba" id="btnArriba">
+    <i class="fa-solid fa-angle-up"></i>
+  </a>
+  <header>
+    <nav class="menu ancho" id="contenedor_menu">
+      <a href="#" class="menumovil" id="icono_menu">
+        <i class="fa-solid fa-bars"></i>
+      </a>
+      <figure>
+        <a href="#"><img src="imagenes/logo-inverse-438x92.webp" alt=""></a>
+      </figure>
+      <ul>
+        <li><a href="#inicio">HOME</a></li>
+        <li><a href="#services">SERVICES</a></li>
+        <li><a href="#repairs">REPAIRS</a></li>
+        <li><a href="#pricing">PRICING</a></li>
+        <li><a href="#contacts">CONTACTS</a></li>
+      </ul>
+      <a href="" class="numero">
+        <i class="fa-solid fa-phone"></i>1-800-123-1234
+      </a>
+    </nav>
+  </header>
+
+  <section class="seccionbanner wow animate__animated animate__fadeIn">
+    <div class="banner_box" id="inicio">
+      <ul class="rslides">
+        <li class="activo">
+          <img src="imagenes/bg-bunner-1.jpg" alt="TechDoc Banner 1">
+          <div class="slide_textos">
+            <h1 class="textobanner">We Can Fix Anything</h1>
+            <p class="texto2banner">
+              TechDoc provides a wide variety of repair services
+              for your gadgets and various devices.
+            </p>
+            <a href="#" class="btn_banner">GET IN TOUCH</a>
+          </div>
+        </li>
+        <li>
+          <img src="imagenes/team-classic-2-391x252.jpg" alt="TechDoc Banner 2">
+          <div class="slide_textos">
+            <h1 class="textobanner">Fast & Reliable Repairs</h1>
+            <p class="texto2banner">
+              From smartphones to laptops, our technicians work quickly
+              to get you back online.
+            </p>
+            <a href="#" class="btn_banner">VIEW SERVICES</a>
+          </div>
+        </li>
+        <li>
+          <img src="imagenes/team-classic-1-391x252.jpg" alt="TechDoc Banner 3">
+          <div class="slide_textos">
+            <h1 class="textobanner">Trusted by Our Clients</h1>
+            <p class="texto2banner">
+              With over 20 years of experience, you can always trust us
+              with your devices.
+            </p>
+            <a href="#" class="btn_banner">CONTACT US</a>
+          </div>
+        </li>
+      </ul>
+      <div class="flechas_slide">
+        <span id="flecha_prev" class="flecha">
+          <i class="fa-solid fa-angle-left"></i>
+        </span>
+        <span id="flecha_next" class="flecha">
+          <i class="fa-solid fa-angle-right"></i>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div
+      class="primerosarticulos wow animate__animated animate__fadeInLeft"
+      data-wow-offset="150"
+      data-wow-delay="0.1s"
+    >
+      <article class="contenedorarticulo">
+        <a class="iconosarticulos" href=""><i class="fa-solid fa-laptop"></i></a>
+        <h3 class="tituloarticulos">Laptop Repair</h3>
+        <br>
+        <p class="textoarticulos">
+          We offer affordable repair services of all laptop brands and models to individual and corporate clients.
+        </p>
+      </article>
+      <article class="contenedorarticulo">
+        <a class="iconosarticulos" href=""><i class="fa-solid fa-mobile-screen-button"></i></a>
+        <h3 class="tituloarticulos">Smartphone Repair</h3>
+        <br>
+        <p class="textoarticulos">
+          We provide smartphone repair services that include solutions even for the most complex issues.
+        </p>
+      </article>
+      <article class="contenedorarticulo">
+        <a class="iconosarticulos" href=""><i class="fa-solid fa-desktop"></i></a>
+        <h3 class="tituloarticulos">Computer Repair</h3>
+        <br>
+        <p class="textoarticulos">
+          Our highly qualified team offers a wide range of PC & Mac repair services as well as free diagnostics.
+        </p>
+      </article>
+    </div>
+    <div
+      class="primerosarticulos wow animate__animated animate__fadeInRight"
+      data-wow-offset="150"
+      data-wow-delay="0.3s"
+    >
+      <article class="contenedorarticulo">
+        <a class="iconosarticulos" href=""><i class="fa-solid fa-mobile-retro"></i></a>
+        <h3 class="tituloarticulos">Media Player Repair</h3>
+        <br>
+        <p class="textoarticulos">
+          The trained technicians of TechDoc maintain and repair a variety of media players.
+        </p>
+      </article>
+      <article class="contenedorarticulo">
+        <a class="iconosarticulos" href=""><i class="fa-regular fa-clock"></i></a>
+        <h3 class="tituloarticulos">Smartwatch Repair</h3>
+        <br>
+        <p class="textoarticulos">
+          We are ready to help you get smartwatches of any brand and model working again.
+        </p>
+      </article>
+      <article class="contenedorarticulo">
+        <a class="iconosarticulos" href=""><i class="fa-solid fa-gamepad"></i></a>
+        <h3 class="tituloarticulos">Game Console Repair</h3>
+        <br>
+        <p class="textoarticulos">
+          TechDoc provides reliable and reasonably priced game console repair services.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section id="repairs" class="wow animate__animated animate__fadeInUp">
+    <div class="secciongris">
+      <h1>
+        What Problems Can We Fix?
+      </h1>
+      <br>
+      <p>
+        From screen repair to battery replacement, our team of talented repair technicians can find a suitable solution for any device that our customers want us to fix.
+      </p>
+      <br>
+      <div class="contenedorproblemas">
+        <article class="tarjetaproblema">
+          <figure>
+            <a href="imagenes/team-classic-1-391x252.jpg"
+               data-fancybox="repairs"
+               data-caption="Water Damage - FROM $50">
+              <img src="imagenes/team-classic-1-391x252.jpg" alt="">
+            </a>
+          </figure>
+          <div class="contenidoproblema">
+            <h3 class="tituloproblema">Water Damage</h3>
+            <p class="textoproblema">FROM $50</p>
+          </div>
+        </article>
+        <article class="tarjetaproblema">
+          <figure>
+            <a href="imagenes/team-classic-2-391x252.jpg"
+               data-fancybox="repairs"
+               data-caption="Cracked Screen - FROM $30">
+              <img src="imagenes/team-classic-2-391x252.jpg" alt="">
+            </a>
+          </figure>
+          <div class="contenidoproblema">
+            <h3 class="tituloproblema">Cracked Screen</h3>
+            <p class="textoproblema">FROM $30</p>
+          </div>
+        </article>
+        <article class="tarjetaproblema">
+          <figure>
+            <a href="imagenes/team-classic-3-391x252.jpg"
+               data-fancybox="repairs"
+               data-caption="Non-working Speaker - FROM $35">
+              <img src="imagenes/team-classic-3-391x252.jpg" alt="">
+            </a>
+          </figure>
+          <div class="contenidoproblema">
+            <h3 class="tituloproblema">Non-working Speaker</h3>
+            <p class="textoproblema">FROM $35</p>
+          </div>
+        </article>
+        <article class="tarjetaproblema">
+          <figure>
+            <a href="imagenes/team-classic-4-391x252.jpg"
+               data-fancybox="repairs"
+               data-caption="No Signal - FROM $20">
+              <img src="imagenes/team-classic-4-391x252.jpg" alt="">
+            </a>
+          </figure>
+          <div class="contenidoproblema">
+            <h3 class="tituloproblema">No Signal</h3>
+            <p class="textoproblema">FROM $20</p>
+          </div>
+        </article>
+        <article class="tarjetaproblema">
+          <figure>
+            <a href="imagenes/team-classic-5-391x252.jpg"
+               data-fancybox="repairs"
+               data-caption="Broken Buttons - FROM $25">
+              <img src="imagenes/team-classic-5-391x252.jpg" alt="">
+            </a>
+          </figure>
+          <div class="contenidoproblema">
+            <h3 class="tituloproblema">Broken Buttons</h3>
+            <p class="textoproblema">FROM $25</p>
+          </div>
+        </article>
+        <article class="tarjetaproblema">
+          <figure>
+            <a href="imagenes/team-classic-6-391x252.jpg"
+               data-fancybox="repairs"
+               data-caption="Dead Battery - FROM $40">
+              <img src="imagenes/team-classic-6-391x252.jpg" alt="">
+            </a>
+          </figure>
+          <div class="contenidoproblema">
+            <h3 class="tituloproblema">Dead Battery</h3>
+            <p class="textoproblema">FROM $40</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccionayuda wow animate__animated animate__zoomIn">
+    <div class="contenedorayuda">
+      <h2 class="tituloayuda">Do You Need Help?</h2>
+      <p class="textoayuda">
+        We are always ready to help you with repair of any electronic device.
+      </p>
+      <a href="" class="btn_ayuda">SEND REQUEST</a>
+    </div>
+    <article class="overlay-ayuda"></article>
+  </section>
+
+  <section class="seccionprecios wow animate__animated animate__fadeInUp" id="pricing">
+    <h1 class="tituloprecios">Our Pricing</h1>
+    <p class="textoprecios">
+      Below you can learn more about different pricing options and devices we work with. Please note
+      that repairs usually take more than one day and depend on your device.
+    </p>
+    <div class="contenedorprecios">
+      <div class="listaprecios iphone" id="lista-precios">
+        <div class="itemprecio" id="a">
+          <span class="diastrabajo">1–2 WORK DAYS</span>
+          <h3 class="tituloprecio">Diagnostic Service</h3>
+          <p class="preciolinea">Price $14.99</p>
+        </div>
+        <div class="itemprecio" id="b">
+          <span class="diastrabajo">5–8 WORK DAYS</span>
+          <h3 class="tituloprecio">Screen Repair/Replacement</h3>
+          <p class="preciolinea">Price $34.99</p>
+        </div>
+        <div class="itemprecio" id="c">
+          <span class="diastrabajo">3–4 WORK DAYS</span>
+          <h3 class="tituloprecio">Battery Replacement</h3>
+          <p class="preciolinea">Price $24.99</p>
+        </div>
+        <div class="itemprecio" id="d">
+          <span class="diastrabajo">3–5 WORK DAYS</span>
+          <h3 class="tituloprecio">Speaker Repair</h3>
+          <p class="preciolinea">Price $18.99</p>
+        </div>
+        <div class="itemprecio" id="e">
+          <span class="diastrabajo">2–3 WORK DAYS</span>
+          <h3 class="tituloprecio">Wi-Fi Module Replacement</h3>
+          <p class="preciolinea">Price $44.99</p>
+        </div>
+      </div>
+      <div class="paneldispositivos">
+        <ul class="listadispositivos">
+          <li class="dispositivo activo" onclick="cambiarTab(this, 'iphone')">
+            <i class="fa-solid fa-arrow-right"></i> IPHONE 8/10
+          </li>
+          <li class="dispositivo" onclick="cambiarTab(this, 'galaxy')">
+            <i class="fa-solid fa-arrow-right"></i> GALAXY S10
+          </li>
+          <li class="dispositivo" onclick="cambiarTab(this, 'ipad')">
+            <i class="fa-solid fa-arrow-right"></i> IPAD PRO
+          </li>
+          <li class="dispositivo" onclick="cambiarTab(this, 'macbook')">
+            <i class="fa-solid fa-arrow-right"></i> MACBOOK
+          </li>
+        </ul>
+        <a href="#" class="btn_vermas">VIEW MORE</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="secciontestimonios wow animate__animated animate__fadeIn">
+    <h1 class="titulotestimonios">Testimonials</h1>
+    <div id="carousel">
+      <div id="slide-container">
+        <article class="slide" data-slideindex="0">
+          <p class="textotestimonio">
+            My PC was fixed promptly and at a very reasonable price. I was without my
+            computer only for several hours, and it was picked up and delivered at the
+            promised time. Thank you for the great job!
+          </p>
+          <p class="nombretestimonio">Joanna Smith</p>
+        </article>
+        <article class="slide" data-slideindex="1">
+          <p class="textotestimonio">
+            Thank you for your responsiveness to my situation. You were quick to diagnose
+            the problem with my Samsung Galaxy S9 and took great measures to ensure a
+            speedy solution. I am up and running clear of any viruses.
+          </p>
+          <p class="nombretestimonio">James Williams</p>
+        </article>
+        <article class="slide" data-slideindex="2">
+          <p class="textotestimonio">
+            TechDoc provides excellent service at very reasonable rates. Their technicians
+            continuously kept me informed about the repair progress of my laptop. The repairs
+            were performed with excellent results.
+          </p>
+          <p class="nombretestimonio">Kate Anderson</p>
+        </article>
+        <article class="slide" data-slideindex="3">
+          <p class="textotestimonio">
+            I am completely confident in TechDoc's ability to troubleshoot my IT problems
+            in a timely and cost-efficient fashion. Their team is very bright and completely
+            knowledgeable about a very wide range of computer issues.
+          </p>
+          <p class="nombretestimonio">Peter McMillan</p>
+        </article>
+      </div>
+      <div class="contenedor_flechas">
+        <a href="#" id="back-button" class="arrow">
+          <i class="fa-solid fa-chevron-left"></i>
+        </a>
+        <a href="#" id="forward-button" class="arrow">
+          <i class="fa-solid fa-chevron-right"></i>
+        </a>
+      </div>
+      <div class="contenedorusuarios">
+        <img src="imagenes/user-1-60x60.jpg" alt="" class="slide-indicator active">
+        <img src="imagenes/user-2-60x60.jpg" alt="" class="slide-indicator">
+        <img src="imagenes/user-3-60x60.jpg" alt="" class="slide-indicator">
+        <img src="imagenes/user-4-60x60.jpg" alt="" class="slide-indicator">
+      </div>
+    </div>
+  </section>
+
+  <section class="seccionnews wow animate__animated animate__fadeInUp">
+    <h2 class="titulonews">Latest News</h2>
+    <div class="contenedornews">
+      <article class="cardnews">
+        <figure class="cardimg">
+          <img src="imagenes/post-modern-1-370x255.jpg" alt="">
+          <a href="#" class="tagnews">NEWS</a>
+        </figure>
+        <div class="cardbody">
+          <p class="date">MAY 11, 2019</p>
+          <h3 class="cardtitle">10 Reasons iPhone and iPad Screens Crack</h3>
+        </div>
+      </article>
+      <article class="cardnews">
+        <div class="cardbody">
+          <p class="date">APRIL 25, 2019</p>
+          <h3 class="cardtitle">Why Your Tablet May Not Be Charging Properly</h3>
+        </div>
+        <figure class="cardimg">
+          <img src="imagenes/post-modern-2-370x255.jpg" alt="">
+          <a href="#" class="tagnews">NEWS</a>
+        </figure>
+      </article>
+      <article class="cardnews cardlong">
+        <p class="date">JULY 02, 2019</p>
+        <h3 class="cardtitle">
+          20 Useful Tips on Keeping Your PC Safe
+        </h3>
+        <p class="cardtext">
+          Computers are created to increase productivity – personal or business use.
+          Automation is possible through the use of computers and the internet which
+          make everyday operations and transactions more efficient and more accurate.
+          However, there are threats to the...
+        </p>
+        <a href="#" class="tagnews tagbottom">NEWS</a>
+      </article>
+    </div>
+  </section>
+
+  <section
+    class="seccionmarcas wow animate__animated animate__fadeInUp"
+    data-wow-offset="180"
+    data-wow-delay="0.1s"
+  >
+    <h2
+      class="titulomarcas wow animate__animated animate__fadeInDown"
+      data-wow-offset="180"
+      data-wow-delay="0.1s"
+    >
+      Officially Authorized Repair Center
+    </h2>
+    <p
+      class="subtitulomarcas wow animate__animated animate__fadeIn"
+      data-wow-offset="180"
+      data-wow-delay="0.2s"
+    >
+      BRANDS WE WORK WITH
+    </p>
+    <div class="contenedormarcas">
+      <div
+        class="caja-marca wow animate__animated animate__zoomIn"
+        data-wow-offset="180"
+        data-wow-delay="0.2s"
+      >
+        <figure class="marca">
+          <img src="imagenes/logo-1-136x20.webp" alt="Samsung">
+        </figure>
+      </div>
+      <div
+        class="caja-marca wow animate__animated animate__zoomIn"
+        data-wow-offset="180"
+        data-wow-delay="0.3s"
+      >
+        <figure class="marca">
+          <img src="imagenes/logo-2-111x38.webp" alt="Apple">
+        </figure>
+      </div>
+      <div
+        class="caja-marca wow animate__animated animate__zoomIn"
+        data-wow-offset="180"
+        data-wow-delay="0.4s"
+      >
+        <figure class="marca">
+          <img src="imagenes/logo-3-94x36.png" alt="HTC">
+        </figure>
+      </div>
+      <div
+        class="caja-marca wow animate__animated animate__zoomIn"
+        data-wow-offset="180"
+        data-wow-delay="0.5s"
+      >
+        <figure class="marca">
+          <img src="imagenes/logo-4-156x35.webp" alt="Huawei">
+        </figure>
+      </div>
+    </div>
+    <a
+      href="#"
+      class="btn_marcas wow animate__animated animate__fadeInUp"
+      data-wow-offset="180"
+      data-wow-delay="0.6s"
+    >
+      GET IN TOUCH
+    </a>
+  </section>
+
+  <map name="">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d29806.171976246824!2d-89.636864!3d20.9616896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2smx!4v1765422893771!5m2!1ses-419!2smx"
+      width="1200" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </map>
+
+  <section class="seccioncontacto wow animate__animated animate__fadeInUp" id="contacts">
+    <div class="contenedorcontacto">
+      <div class="itemcontacto">
+        <i class="fa-solid fa-phone-volume iconocontacto"></i>
+        <h3 class="titulocontacto">1-800-123-1234</h3>
+        <p class="textocontacto">You can call us anytime</p>
+      </div>
+      <div class="itemcontacto">
+        <i class="fa-regular fa-map iconocontacto"></i>
+        <h3 class="titulocontacto">
+          51 Francis Street, Darlinghurst<br>NSW 2010, United States
+        </h3>
+        <p class="textocontacto"></p>
+      </div>
+      <div class="itemcontacto">
+        <i class="fa-regular fa-paper-plane iconocontacto"></i>
+        <h3 class="titulocontacto">info@demolink.org</h3>
+        <p class="textocontacto">Feel free to email us your questions</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccionformulario wow animate__animated animate__fadeInUp" id="contacto">
+    <h2 class="tituloformulario">Get in Touch</h2>
+    <form class="formcontacto" id="form-contacto" action="#" method="post" novalidate>
+      <div class="grupoform">
+        <input
+          type="text"
+          class="campoform"
+          id="nombre"
+          name="nombre"
+          placeholder="Name">
+        <small class="mensaje-error"></small>
+      </div>
+      <div class="grupoform">
+        <input
+          type="email"
+          class="campoform"
+          id="correo"
+          name="correo"
+          placeholder="Email">
+        <small class="mensaje-error"></small>
+      </div>
+      <div class="grupoform">
+        <input
+          type="text"
+          class="campoform"
+          id="asunto"
+          name="asunto"
+          placeholder="Subject">
+        <small class="mensaje-error"></small>
+      </div>
+      <div class="grupoform">
+        <textarea
+          class="areamensaje"
+          id="mensaje"
+          name="mensaje"
+          placeholder="Message"></textarea>
+        <small class="mensaje-error"></small>
+      </div>
+      <button type="submit" class="btn_form">SEND MESSAGE</button>
+    </form>
+  </section>
+
+
+
+  <footer class="footer wow animate__animated animate__fadeInUp">
+    <div class="footer-contenedor">
+      <div class="footer-left">
+        <figure class="footer-logo">
+          <img src="imagenes/logo-inverse-438x92.webp" alt="">
+        </figure>
+        <p class="footer-texto">
+          TechDoc was founded by an experienced team of technicians who know how to get any modern PC or gadget working the right way.
+          With over 20 years of expertise, you can always trust us.
+        </p>
+        <div class="footer-line"></div>
+        <p class="footer-copy">© 2025 TechDoc. All Rights Reserved.</p>
+      </div>
+      <div class="footer-right">
+        <div class="footer-subscribe">
+          <h4 class="footer-subtitle-right">SUBSCRIBE & STAY UPDATED</h4>
+          <div class="subscribe-row">
+            <input type="email" placeholder="E-mail" class="subscribe-input">
+            <a href="#" class="subscribe-btn">SUBSCRIBE</a>
+          </div>
+        </div>
+        <div class="footer-info-row">
+          <div class="footer-phone">
+            <h4 class="footer-subtitle-right">PHONE AND ADDRESS</h4>
+            <p class="footer-contact-line">
+              <i class="fa-solid fa-location-dot"></i>
+              51 Francis Street, Darlinghurst NSW 2010, United States
+            </p>
+            <p class="footer-contact-line">
+              <i class="fa-solid fa-phone"></i>
+              1-800-123-1234
+            </p>
+          </div>
+          <div class="footer-social">
+            <h4 class="footer-subtitle-right">GET SOCIAL</h4>
+            <p class="footer-info-text">
+              Follow us to stay connected and receive instant updates.
+            </p>
+            <div class="footer-social-icons">
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <section id="modal" class="fondomodal">
+    <div class="promocion">
+      <a href="#" id="cerrar_modal" class="cerrar_modal">X</a>
+      <h2 class="titulo_modal">Reparación Celulares</h2>
+      <div class="video-responsive">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/mbJcPjzzqF8?si=jyeFFy9nMEN9C5NJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function cambiarTab(elemento, tab) {
+      var lista = document.getElementById("lista-precios");
+      var botones = document.querySelectorAll(".dispositivo");
+      lista.classList.remove("iphone", "galaxy", "ipad", "macbook");
+      lista.classList.add(tab);
+      for (var i = 0; i < botones.length; i++) {
+        botones[i].classList.remove("activo");
+      }
+      elemento.classList.add("activo");
+    }
+  </script>
+
+  <script src="carousel.js"></script>
+  
+
+  <script>
+  $(document).ready(function(){
+    let index = 0;
+    const slides = $(".rslides li");
+    const total = slides.length;
+    let autoSlide;
+    slides.hide().removeClass("activo");
+    slides.eq(0).addClass("activo").show();
+    function mostrarSlide(i){
+      slides.removeClass("activo").fadeOut(300);
+      slides.eq(i).addClass("activo").fadeIn(300);
+    }
+    function iniciarAutoSlide(){
+      autoSlide = setInterval(function(){
+        index++;
+        if(index >= total){
+          index = 0;
+        }
+        mostrarSlide(index);
+      }, 4000);
+    }
+    function reiniciarAutoSlide(){
+      clearInterval(autoSlide);
+      iniciarAutoSlide();
+    }
+    $("#flecha_next").click(function(e){
+      e.preventDefault();
+      index++;
+      if(index >= total){
+        index = 0;
+      }
+      mostrarSlide(index);
+      reiniciarAutoSlide();
+    });
+    $("#flecha_prev").click(function(e){
+      e.preventDefault();
+      index--;
+      if(index < 0){
+        index = total - 1;
+      }
+      mostrarSlide(index);
+      reiniciarAutoSlide();
+    });
+    iniciarAutoSlide();
+  });
+  </script>
+
+  <script>
+    $(".menumovil").click(function (e) {
+      e.preventDefault();
+      $(".menu ul").slideToggle(200, function () {
+        if ($(this).is(":visible")) {
+          $("body").addClass("menu-abierto");
+        } else {
+          $("body").removeClass("menu-abierto");
+        }
+      });
+    });
+  </script>
+
+  <script>
+    $(".menu a").click(function(e){
+      var destino = $(this).attr("href");
+      if (destino && destino.startsWith("#") && destino.length > 1) {
+        e.preventDefault();
+        var $target = $(destino);
+        if ($target.length) {
+          $("html, body").animate({
+            scrollTop: $target.offset().top - 90
+          }, 600);
+        }
+        if ($(window).width() <= 430) {
+          $(".menu ul").slideUp();
+        }
+      }
+    });
+  </script>
+
+  <script>
+    $(window).scroll(function () {
+      if ($(this).scrollTop() > 0) {
+        $("#btnArriba").addClass("mostrar");
+      } else {
+        $("#btnArriba").removeClass("mostrar");
+      }
+    });
+    $("#btnArriba").click(function (e) {
+      e.preventDefault();
+      $("html, body").animate({ scrollTop: 0 }, 600);
+    });
+  </script>
+
+  <script>
+    Fancybox.bind('[data-fancybox="repairs"]', {});
+  </script>
+
+  <script>
+    new WOW().init();
+  </script>
+
+  <script>
+  function onScroll(){
+    const scrollTop = window.scrollY;
+    if (scrollTop > 600) {
+      $("#modal").addClass("mostrar");
+      window.removeEventListener('scroll', onScroll);
+    }
+  }
+  window.addEventListener('scroll', onScroll);
+
+  $("#boton_modal").click(function (e) {
+    e.preventDefault();
+    $("#modal").addClass("mostrar");
+  });
+
+  $("#cerrar_modal").click(function (e) {
+    e.preventDefault();
+    $("#modal").removeClass("mostrar");
+  });
+
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') {
+      $("#modal").removeClass("mostrar");
+    }
+  });
+
+  window.onclick = function (event) {
+    const modal = document.getElementById("modal");
+    if (event.target === modal) {
+      $("#modal").removeClass("mostrar");
+    }
+  };
+  </script>
+
+</body>
+</html>

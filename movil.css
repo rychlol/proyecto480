@@ -1,0 +1,382 @@
+@media (max-width: 480px){
+
+  header{
+    background-color: var(--colormenu);
+  }
+
+  .menu{
+    max-width: 100%;
+    padding: 10px 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    height: auto;
+    gap: 10px;
+  }
+
+  .menumovil{
+    display: block;
+    font-size: 26px;
+    color: var(--colorblanco);
+  }
+
+  .menu figure img{
+    max-width: 180px;
+  }
+
+  .numero{
+    display: none;
+  }
+
+  .menu ul{
+    display: none;
+    list-style: none;
+    width: 100%;
+    flex-direction: column;
+    font-size: 14px;
+  }
+
+  .menu ul li{
+    width: 100%;
+  }
+
+  .menu ul li a{
+    display: block;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+
+  .imagenbanner{
+    height: auto;
+  }
+
+  .textobanner{
+    font-family: var(--tipografiaprimaria);
+    font-weight: 900;
+    font-style: normal;
+    font-size: 30px;
+    color: var(--colorblanco);
+  }
+
+  .texto2banner{
+    font-family: var(--tipografiaprimaria);
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--colorblanco);
+  }
+
+  .btn_banner{
+    text-decoration: none;
+    padding: 14px 32px;
+    border-radius: 30px;
+    background-color: var(--colorverde);
+    color: var(--colorblanco);
+    font-weight: 800;
+    font-size: 12px;
+  }
+
+  .secciongris{
+    padding: 40px 0;
+  }
+
+  .contenedorproblemas{
+    max-width: 100%;
+  }
+
+  .tarjetaproblema{
+    width: 100%;
+  }
+
+  .seccionayuda{
+    padding: 60px 20px;
+    background-attachment: scroll;
+    background-position: center;
+  }
+
+  .contenedorayuda{
+    max-width: 100%;
+  }
+
+  .tituloayuda{
+    font-size: 24px;
+  }
+
+  .textoayuda{
+    font-size: 13px;
+  }
+
+  .seccionprecios{
+    padding: 50px 0;
+  }
+
+  .contenedorprecios{
+    max-width: 100%;
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .paneldispositivos{
+    border-radius: 0;
+    margin-top: 15px;
+    width: 100%;
+  }
+
+  .listadispositivos{
+    padding: 20px 25px 0;
+    list-style: none;
+  }
+
+  .dispositivo{
+    text-align: left;
+    font-size: 14px;
+    padding: 6px 0;
+    color: #b8bdc7;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .dispositivo i{
+    display: none;
+  }
+
+  .dispositivo.activo{
+    color: #ffffff;
+    font-weight: 700;
+  }
+
+  .dispositivo.activo i{
+    display: inline-block;
+    color: var(--colorverde);
+  }
+
+  .btn_vermas{
+    width: 100%;
+    border-radius: 0 0 4px 4px;
+  }
+
+  .listaprecios{
+    width: 100%;
+  }
+
+  .secciontestimonios{
+    padding: 40px 0;
+  }
+
+  #carousel{
+    max-width: 100%;
+  }
+
+  .slide{
+    padding: 30px 20px 35px;
+  }
+
+  .textotestimonio{
+    font-size: 16px;
+  }
+
+  .contenedor_flechas{
+    top: 52%;
+  }
+
+  .arrow{
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+  }
+
+  .contenedorusuarios{
+    gap: 15px;
+    margin-top: 25px;
+  }
+
+  .slide-indicator{
+    width: 55px;
+    height: 55px;
+  }
+
+  .contenedornews{
+    flex-direction: column;
+    padding: 0 15px;
+    gap: 20px;
+  }
+
+  .cardnews{
+    width: 100%;
+  }
+
+  .cardlong{
+    padding: 25px 20px 30px;
+  }
+
+  .cardlong .tagnews{
+    position: static;
+    display: inline-block;
+    max-width: 65px;
+    margin-top: 20px;
+    padding: 6px 16px;
+  }
+
+  .cardlong .tagbottom{
+    bottom: auto;
+    left: auto;
+  }
+
+  .seccionmarcas{
+    padding: 50px 0 60px;
+  }
+
+  .contenedormarcas{
+    max-width: 100%;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .caja-marca{
+    width: 80%;
+    max-width: 280px;
+    height: 95px;
+  }
+
+  .btn_marcas{
+    width: 80%;
+    max-width: 280px;
+    padding: 16px 0;
+  }
+
+  map iframe{
+    width: 100% !important;
+    height: 300px !important;
+  }
+
+  .contenedorcontacto{
+    flex-direction: column;
+    gap: 45px;
+  }
+
+  .itemcontacto{
+    width: 100%;
+  }
+
+  .iconocontacto{
+    font-size: 48px;
+  }
+
+  .seccionformulario{
+    padding: 50px 0 60px;
+  }
+
+  .formcontacto{
+    max-width: 100%;
+    padding: 0 15px;
+  }
+
+  .btn_form{
+    width: 80%;
+    max-width: 260px;
+  }
+
+  .footer{
+    padding: 40px 0;
+  }
+
+  .footer-contenedor{
+    flex-direction: column-reverse;
+    gap: 35px;
+    padding: 0 20px;
+  }
+
+  .footer-right{
+    width: 100%;
+  }
+
+  .subscribe-row{
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .subscribe-input{
+    width: 100%;
+  }
+
+  .subscribe-btn{
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer-info-row{
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .footer-social-icons{
+    justify-content: flex-start;
+  }
+
+  .slide_textos{
+    position: absolute;
+    top: 45%;
+    left: 20px;
+    transform: translateY(-50%);
+    width: 85%;
+    text-align: left;
+    background: none !important;
+    padding: 0;
+  }
+
+  .slide_textos h1{
+    font-size: 32px;
+    line-height: 1.2;
+    color: #ffffff;
+    margin-bottom: 16px;
+    text-align: left;
+  }
+
+  .slide_textos p{
+    font-size: 15px;
+    line-height: 1.4;
+    color: #ffffff;
+    margin-bottom: 35px;
+    text-align: left;
+  }
+
+  .btn_banner{
+    display: inline-block;
+    padding: 16px 38px;
+    background-color: #1bbc5d;
+    color: #ffffff;
+    font-weight: 700;
+    border-radius: 30px;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 25px;
+  }
+
+  .rslides li img{
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .flechas_slide{
+    padding: 0 10px;
+  }
+
+  .flecha{
+    font-size: 22px;
+    padding: 6px 10px;
+  }
+
+  .btn-arriba {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+    bottom: 18px;
+    right: 18px;
+  }
+
+}
